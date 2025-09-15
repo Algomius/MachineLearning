@@ -1,0 +1,22 @@
+- Installer python : https://www.python.org/
+- Installer VScode : https://code.visualstudio.com/
+- Installer Jupyter : 
+--> pip install jupyter
+--> extension VSCode
+
+- Librairie mathématiques : 
+--> Calcul algébrique : pip install sympy
+--> Matrices : pip install numpy
+--> Calcul scientifique : pip install scipy
+
+- Librairie graphiques : 
+--> pip install matplotlib
+--> pip install seaborn
+
+- Manipulation de données : 
+--> pip install pandas
+
+- Machine learning : 
+--> pip install scikit-learn
+--> pip install keras
+--> pip install tensorflow
